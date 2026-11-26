@@ -1,5 +1,5 @@
 # Hi, I'm Elena Kravchenko 👋
-**Student of BSU FAMCS | Java Backend Engineer | Applied Math Enthusiast**
+**Student of BSU FAMCS | Java Backend |  ML Engineering**
 
 Я бэкенд-разработчик на Java. В разработке фокусируюсь на проектировании систем с учетом производительности , алгоритмической оптимизации и Concurrency. Интересуюсь ML Engineering .
 
